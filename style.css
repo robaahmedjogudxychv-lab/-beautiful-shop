@@ -1,0 +1,131 @@
+/* ---- الألوان والخطوط ---- */
+:root {
+    --primary-color: #6a1b9a; /* بنفسجي غامق (لون أساسي) */
+    --secondary-color: #ba68c8; /* بنفسجي فاتح (للتأكيد) */
+    --light-bg: #f1b9fa; /* خلفية بنفسجية فاتحة جداً */
+    --dark-bg: #4a148c; /* بنفسجي داكن جداً (للفوتر والنص) */
+    --text-color: #333;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    color: var(--text-color);
+    background-color: var(--light-bg);
+    direction: rtl; /* اتجاه الكتابة من اليمين لليسار */
+    text-align: right;
+
+}
+
+/* ---- تنسيق عام للروابط والأزرار ---- */
+a {
+    color: var(--primary-color);
+    text-decoration: none;
+}
+a:hover {
+    color: var(--dark-bg);
+}
+
+.btn-primary {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+    transition: background-color 0.3s ease;
+}
+.btn-primary:hover {
+    background-color: #4a148c; /* بنفسجي أغمق عند التمرير */
+    border-color: #4a148c;
+}
+
+
+/* ---- تنسيق الرأس (Header) والذيل (Footer) ---- */
+header {
+    background-color: var(--primary-color);
+    color: #fff;
+    padding: 2rem 0;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+footer {
+    background-color: var(--dark-bg);
+    color: #fff;
+    padding: 1.5rem 0;
+}
+
+/* ---- تنسيق شريط التنقل (Navbar) ---- */
+.navbar-brand {
+    font-weight: bold;
+    font-size: 1.5rem;
+    color: #fff !important;
+
+}
+
+.navbar-nav .nav-link {
+    font-weight: 500;
+    color: rgba(255, 255, 255, 0.8) !important;
+    transition: color 0.3s ease;
+}
+.navbar-nav .nav-link:hover {
+    color: #fff !important;
+}
+
+/* ---- تنسيق Grid و Flexbox ---- */
+.grid-container, .products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.grid-item {
+    background-color: #fff;
+
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.grid-item:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.grid-item img {
+    border-radius: 8px;
+}
+
+/* ---- تنسيق المنتجات ---- */
+.price {
+    color: var(--primary-color);
+
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+/* ---- تنسيق الواجهة المتجاوبة (Responsive) ---- */
+@media (max-width: 768px) {
+    .grid-container, .products-grid {
+        grid-template-columns: 1fr;
+    }
+}
+/* ---- تخصيص ألوان الـ Modal ---- */
+.modal-content .btn-primary {
+    background-color: var(--primary-color) !important;
+    border-color: var(--primary-color) !important;
+}
+
+.modal-content .btn-primary:hover {
+    background-color: var(--dark-bg) !
+
+important;
+    border-color: var(--dark-bg) !important;
+}
+
+/* لتغيير لون زر "Back to Login" */
+.modal-content .btn-secondary {
+    background-color: #8e4cda !important; /* لون رمادي مناسب */
+    border-color: #ca76ee !important;
+}
+
+/* لتغيير لون عنوان "Create New Account" */
+.modal-content .modal-title {
+    color: var(--dark-bg) !important;
+}
